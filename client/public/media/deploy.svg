@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 640" width="1200" height="640" role="img" aria-label="A terminal window with a successful deploy log">
+  <defs>
+    <linearGradient id="bg2" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0f172a"/>
+      <stop offset="1" stop-color="#1e293b"/>
+    </linearGradient>
+    <filter id="glow2"><feGaussianBlur stdDeviation="36"/></filter>
+  </defs>
+  <rect width="1200" height="640" fill="url(#bg2)"/>
+  <circle cx="980" cy="130" r="130" fill="#22d3ee" opacity="0.22" filter="url(#glow2)"/>
+  <circle cx="200" cy="540" r="140" fill="#34d399" opacity="0.18" filter="url(#glow2)"/>
+  <rect x="120" y="96" width="960" height="450" rx="22" fill="#0b1220" stroke="#334155" stroke-width="2"/>
+  <path d="M142 96h916a22 22 0 0 1 22 22v30H120v-30a22 22 0 0 1 22-22Z" fill="#111c2e"/>
+  <circle cx="156" cy="122" r="7" fill="#f87171"/>
+  <circle cx="182" cy="122" r="7" fill="#fbbf24"/>
+  <circle cx="208" cy="122" r="7" fill="#34d399"/>
+  <rect x="520" y="116" width="160" height="12" rx="6" fill="#334155"/>
+  <g font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="20">
+    <text x="156" y="196" fill="#94a3b8">$ npm run deploy</text>
+    <text x="156" y="240" fill="#e2e8f0">Building client… <tspan fill="#34d399">done in 1.8s</tspan></text>
+    <text x="156" y="284" fill="#e2e8f0">Running migrations… <tspan fill="#34d399">5 applied</tspan></text>
+    <text x="156" y="328" fill="#e2e8f0">Seeding database… <tspan fill="#34d399">18 posts, 7 users</tspan></text>
+    <text x="156" y="372" fill="#e2e8f0">Health check <tspan fill="#22d3ee">GET /api/health</tspan> → <tspan fill="#34d399">200 OK</tspan></text>
+    <text x="156" y="436" fill="#34d399">deployed to production</text>
+    <text x="156" y="480" fill="#64748b">listening on port 4000</text>
+  </g>
+</svg>
