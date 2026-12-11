@@ -1,0 +1,29 @@
+# dependencies
+node_modules/
+.pnp
+.pnp.js
+
+# build output
+client/dist/
+server/dist/
+
+# database files (created on first run)
+server/data/
+*.db
+*.db-journal
+*.db-wal
+*.db-shm
+
+# environment
+.env
+.env.local
+server/.env
+client/.env
+
+# logs and editor files
+npm-debug.log*
+yarn-error.log*
+*.log
+.DS_Store
+.vscode/
+.idea/
